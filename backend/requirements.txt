@@ -1,10 +1,13 @@
-fastapi==0.111.0
+fastapi==0.165.0
+# FastAPI 0.165 requires starlette>=1.6.0; pin the patched release to clear the
+# flagged starlette CVE (scanner wanted >=1.3.1). Needs Python >=3.11 (see Dockerfile).
+starlette==1.10.0
 uvicorn==0.30.1
 sqlalchemy==2.0.30
 pg8000==1.31.1
 scramp>=1.4.0
-pydantic==2.7.4
-pydantic-settings==2.3.4
+pydantic==2.14.1
+pydantic-settings==2.6.1
 alembic==1.13.1
 python-dotenv==1.0.1
 pytest==8.2.2
